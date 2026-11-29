@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KlkOS - Windows 11 liteado pa PC malos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
+a{color:#00a2ff;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;background:rgba(0,0,0,.92);border-bottom:1px solid #222;z-index:10}
+.nav-in{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo pre{color:#00a2ff;font-family:monospace;font-size:6px;line-height:1.1;white-space:pre;margin:0}
+.logo b{font-size:22px}.logo b span{color:#00a2ff}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;align-items:center}
+.btn{display:inline-block;background:#007bff;color:#fff!important;padding:10px 18px;border-radius:8px;font-weight:700;border:1px solid #007bff}
+.btn-ghost{background:transparent;border:1px solid #444;color:#fff!important}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;padding:32px 0;align-items:start}
+@media(max-width:850px){.hero{grid-template-columns:1fr}}
+.badge{display:inline-block;border:1px solid #007bff;color:#00a2ff;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+.hero-koala{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:11px;margin:16px 0 0}
+h1{font-size:64px;line-height:1;margin:8px 0 12px}h1 span{color:#00a2ff}
+h2{font-size:28px;margin:28px 0 10px}h3{font-size:17px;margin-bottom:6px}
+p{color:#bbb}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.stat{border:1px solid #222;border-radius:10px;padding:12px 14px;min-width:130px;background:#050505}
+.stat b{font-size:20px;color:#fff;display:block}.stat span{font-size:12px;color:#888}
+.terminal{background:#0a0a0a;border:1px solid #222;border-radius:12px;overflow:hidden}
+.term-bar{background:#111;padding:8px 12px;font-size:12px;color:#888;display:flex;gap:6px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.term-body{padding:16px;display:grid;grid-template-columns:auto 1fr;gap:16px;font-family:monospace;font-size:12px;line-height:1.6}
+@media(max-width:550px){.term-body{grid-template-columns:1fr}}
+.koala{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:10px;margin:0}
+.term-lines{color:#ddd}.term-lines b{color:#00a2ff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:550px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid #222;border-radius:12px;padding:16px;background:#050505}.card p{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid #222;padding:10px;text-align:left}th{background:#0a0a0a;color:#00a2ff}
+ul{padding-left:20px;color:#bbb}
+.section{border-top:1px solid #222;padding:12px 0 20px}
+.video-box{border:1px solid #222;border-radius:12px;padding:20px;background:#050505;text-align:center}
+.footer{border-top:1px solid #222;padding:22px 20px;text-align:center;color:#777;font-size:13px}
+.footer pre{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:10px;margin:0 auto 10px;display:inline-block;text-align:left}
+.center{text-align:center}
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<div class="logo"><pre>KKKK KKKK
+K  K K  K
+KKKK KKKK
+K  K K  K
+KKKK KKKK</pre><b>Klk<span>OS</span></b></div>
+<nav class="links"><a href="#inicio">Inicio</a><a href="#caracteristicas">Características</a><a href="#rendimiento">Rendimiento</a><a href="#toolbox">Klk Toolbox</a><a href="#ediciones">Ediciones</a><a href="#instalar">Instalar</a><a href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">TikTok @naibel_klkos</a><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a></nav>
+</div></header>
+<main class="wrap" id="inicio">
+<section class="hero">
+<div>
+<span class="badge">KlkOS - Windows 11 liteado</span>
+<pre class="hero-koala">  KKKK     KKKK
+ K    K   K    K
+K  K  K   K  K  K
+K  K  KKKKK  K  K
+K  K  K   K  K  K
+ K  K  K K  K  K
+  KKKK  KKK  KKKK</pre>
+<h1>Klk<span>OS</span></h1>
+<p><b style="color:#fff">Windows 11 liteado pa PC malos como el mío.</b><br>Solo lo esencial pa arrancar, sin bloat, sin cuento. 55 procesos, 1.2GB en idle, 12GB instalado.</p>
+<div class="stats"><div class="stat"><b>55 procesos</b><span>en idle, solo lo esencial</span></div><div class="stat"><b>1.2GB en idle</b><span>en reposo, sin abrir nada</span></div><div class="stat"><b>12GB instalado</b><span>recién instalado en el disco</span></div></div>
+<p><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a> &nbsp; <a class="btn btn-ghost" href="#ediciones">Ver Ediciones</a></p>
+<p style="font-size:13px;margin-top:12px">hola esta es mi pagina, aqui esta KlkOS pa pc malos como el mio xD</p>
+</div>
+<div class="terminal"><div class="term-bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>&nbsp; naibel@klkos: ~/fastfetch</div><div class="term-body"><pre class="koala">  KKKK     KKKK
+ K    K   K    K
+K  K  K   K  K  K
+K  K  KKKKK  K  K
+K  K  K   K  K  K
+ K  K  K K  K  K
+  KKKK  KKK  KKKK
+       KlkOS</pre><div class="term-lines"><b>naibel@klkos</b><br>-------------<br><b>OS:</b> KlkOS 11 Pro<br><b>Host:</b> Acer Aspire A114-33<br><b>Kernel:</b> Windows 11<br><b>CPU:</b> Intel Celeron N4500 (2) @ 2.80GHz<br><b>GPU:</b> Intel UHD Graphics<br><b>Memory:</b> 1.2GB / 8GB<br><b>Processes:</b> 55<br><b>Disk:</b> 12GB / 116GB<br><b>DE:</b> Windows<br><b>WM:</b> DWM<br><br><span style="color:#00a2ff">LIGHTWEIGHT. OPTIMIZED. YOURS.</span></div></div></div>
+</section>
+<section class="section" id="caracteristicas">
+<h2>Características</h2>
+<div class="grid">
+<div class="card"><h3>Ultra Ligero</h3><p>55 procesos, 1.2GB en idle, 12GB instalado. Solo lo esencial pa arrancar.</p></div>
+<div class="card"><h3>Sin Bloat</h3><p>Sin Edge, sin Copilot, sin Telemetría pesada. Sin apps que nadie usa.</p></div>
+<div class="card"><h3>Arranque Limpio y Rápido</h3><p>Solo procesos esenciales, prende rápido y sobra RAM pa jugar.</p></div>
+<div class="card"><h3>Probado, no inventado</h3><p>Probado en Acer Aspire A114-33, Celeron N4500, 8GB RAM, eMMC 116GB.</p></div>
+</div>
+</section>
+<section class="section" id="rendimiento">
+<h2>KlkOS te da un Windows completo, sin lo que te frena</h2>
+<ul><li>Procesos esenciales solamente</li><li>Plan de energía al máximo cuando está enchufado</li><li>Memoria optimizada pa 8GB</li><li>Sin servicios que te comen CPU</li></ul>
+</section>
+<section class="section" id="toolbox">
+<h2>Klk Toolbox</h2>
+<p><b style="color:#fff">Un script en tu escritorio, como Ghost Spectre Toolbox.</b></p>
+<p>Klk Toolbox no es una app ni un enlace, es un script que viene en el escritorio de KlkOS, como el de Ghost Spectre. Ahí mismo puedes instalar navegadores, instalar dependencias y aplicar tweaks extras. Viene en el sistema, no tienes que descargarlo aparte.</p>
+<ul><li>Script en el escritorio, no una app</li><li>Instalar navegadores</li><li>Instalar dependencias</li><li>Aplicar tweaks extras</li><li>Viene en el sistema, no es un enlace</li></ul>
+<p style="font-size:13px;color:#888">Lo encuentras en el escritorio cuando instalas KlkOS.</p>
+</section>
+<section class="section" id="ediciones">
+<h2>Ediciones</h2>
+<table><tr><th>Edición</th><th>Build</th><th>Tamaño</th><th>Estado</th></tr><tr><td><b>KlkOS 11 Pro</b></td><td>v1.0 - 55 procesos</td><td>12GB instalado</td><td>Disponible</td></tr></table>
+<ul><li>Plan de energía KlkOS incluido</li><li>Anti-cheat friendly</li><li>Klk Toolbox incluido en el escritorio</li></ul>
+<p><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a> &nbsp; <a href="https://drive.google.com/uc?export=download&id=1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk" target="_blank" rel="noopener">Descarga directa</a></p>
+</section>
+<section class="section">
+<h2>Mira el video</h2>
+<div class="video-box"><p><b style="color:#fff">Video hecho con CapCut IA, ya publicado en TikTok @naibel_klkos.</b></p><p>El video no va dentro de la página pa que GitHub no de errores, míralo en TikTok.</p><p style="margin-top:12px"><a class="btn" href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">Ver en TikTok @naibel_klkos</a></p><p style="font-size:13px;margin-top:10px">KlkOS - LIGHTWEIGHT. OPTIMIZED. YOURS. - COMING SOON. - CREATED BY Naibel</p></div>
+</section>
+<section class="section" id="instalar">
+<h2>Cómo se instala</h2>
+<p><b style="color:#fff">1.</b> Descarga la ISO desde Drive<br><b style="color:#fff">2.</b> Pásala a USB con Ventoy o Rufus<br><b style="color:#fff">3.</b> Bootea del USB e instala normal como Windows 11</p>
+<p style="font-size:13px">Haz respaldo antes, instalación limpia.</p>
+<h2>Changelogs</h2>
+<p><b style="color:#fff">KlkOS v1.0</b> - 55 procesos, 1.2GB idle, 12GB instalado, primer release estable.</p>
+</section>
+<section class="section center">
+<h2>Descargar KlkOS</h2>
+<p>El link oficial de Drive, ya está listo.</p>
+<p style="margin-top:14px"><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar desde Drive</a> &nbsp; <a class="btn btn-ghost" href="https://drive.google.com/uc?export=download&id=1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk" target="_blank" rel="noopener">Descarga directa</a></p>
+</section>
+</main>
+<footer class="footer">
+<pre>  KKKK     KKKK
+ K    K   K    K
+K  K  K   K  K  K
+K  K  KKKKK  K  K
+K  K  K   K  K  K
+ K  K  K K  K  K
+  KKKK  KKK  KKKK</pre>
+<p>KlkOS - hecho por Naibel - neo-klkos.github.io - Klk pa PC malos<br>TikTok: @naibel_klkos - <a href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">tiktok.com/@naibel_klkos</a></p>
+</footer>
+</body>
+</html>
