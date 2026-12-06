@@ -46,10 +46,41 @@ footer{border-top:1px solid var(--line);padding:30px 16px;text-align:center;colo
 .term-body{padding:17px;font-family:ui-monospace,SFMono,Menlo,monospace;font-size:12.5px;line-height:1.7;color:#d3dce6;overflow-x:auto}
 .bar-row{display:flex;align-items:center;gap:10px;margin:7px 0}.bar-row label{width:70px;color:#9aa9ba;flex:none}.bar{flex:1;height:9px;background:#1a2633;border-radius:99px;overflow:hidden;min-width:50px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#159aff,#41e6a4);border-radius:99px;box-shadow:0 0 10px rgba(0,162,255,.25)}
 .cpu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.cpu{font-size:11px;color:#94a4b4}.cpu b{color:#f4f8fc;margin-left:4px}.proc{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:12px;color:#cbd6e1}
+
+/* Intro: barrera con lluvia de codigo + koala */
+#intro{position:fixed;inset:0;z-index:100;background:#030608;display:flex;align-items:center;justify-content:center;transition:opacity .8s ease;cursor:pointer}
+#intro.hide{opacity:0;pointer-events:none}
+#rain{position:absolute;inset:0;width:100%;height:100%}
+.intro-inner{position:relative;text-align:center}
+.intro-koala{width:120px;height:120px;margin:0 auto 10px;filter:drop-shadow(0 12px 26px rgba(0,162,255,.45));animation:float 4s ease-in-out infinite}
+.intro-brand{font-size:40px;font-weight:800;letter-spacing:-1px}
+.intro-brand i{color:var(--blue);font-style:normal}
+.intro-slogan{color:#8FD8FF;font-size:14px;margin-top:4px}
+.intro-hint{color:#6b7684;font-size:11px;margin-top:18px}
 @media(max-width:700px){.head{padding:11px 16px}.head nav{gap:0}.head nav a{padding:7px 8px;font-size:12px}.wrap{padding-left:17px;padding-right:17px}.hero{padding-top:112px}.stats{gap:10px}.stat{padding:15px 9px}.stat b{font-size:23px}.grid3,.grid2{gap:10px}.term-body>div:first-child{gap:12px;flex-wrap:wrap}}
 @media(max-width:520px){.head nav{display:none}.wrap{padding-bottom:54px}.hero{padding-top:101px}.koala-wrap{width:150px;height:150px;margin-bottom:17px}h1{font-size:42px;letter-spacing:-2px}.sub{font-size:15px}.stats{grid-template-columns:1fr 1fr;margin-top:25px}.stat{border-radius:15px}.stat b{font-size:22px}h2{margin-top:48px}.grid3,.grid2{grid-template-columns:1fr}.card{padding:17px}table{font-size:12px}th,td{padding:10px 9px}.term-body{padding:12px;font-size:11px}.bar-row{gap:7px}.bar-row label{width:45px}.bar-row span{max-width:45%;overflow-wrap:anywhere}.cpu-grid{grid-template-columns:1fr 1fr}ol li{padding-left:51px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
+<div id="intro" role="presentation" aria-label="Bienvenida Klk Linux">
+  <canvas id="rain"></canvas>
+  <div class="intro-inner">
+    <svg class="intro-koala" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs><linearGradient id="kblueI" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C2FF"/><stop offset="1" stop-color="#007BFF"/></linearGradient><radialGradient id="earI" cx="50%" cy="50%"><stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#005BBB"/></radialGradient></defs>
+      <circle cx="38" cy="52" r="38" fill="url(#earI)"/><circle cx="162" cy="52" r="38" fill="url(#earI)"/>
+      <circle cx="38" cy="52" r="19" fill="#05080A"/><circle cx="162" cy="52" r="19" fill="#05080A"/>
+      <ellipse cx="100" cy="115" rx="72" ry="66" fill="url(#kblueI)"/>
+      <circle cx="72" cy="102" r="9" fill="#05080A"/><circle cx="128" cy="102" r="9" fill="#05080A"/>
+      <circle cx="75" cy="99" r="2.5" fill="#fff" opacity=".9"/><circle cx="131" cy="99" r="2.5" fill="#fff" opacity=".9"/>
+      <path d="M88 122 Q100 116 112 122 Q112 136 100 140 Q88 136 88 122 Z" fill="#05080A"/>
+      <path d="M70 152 L130 152" stroke="#05080A" stroke-width="4" stroke-linecap="round"/>
+      <path d="M100 140 L100 152" stroke="#05080A" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <div class="intro-brand">Klk <i>Linux</i></div>
+    <div class="intro-slogan">Ligero, Rápido, Tuyo.</div>
+    <div class="intro-hint">clic para entrar</div>
+  </div>
+</div>
+
 <header id="hdr"><div class="head"><svg class="logo-mini" viewBox="0 0 100 100"><circle cx="22" cy="32" r="18" fill="#00A2FF"/><circle cx="78" cy="32" r="18" fill="#00A2FF"/><circle cx="22" cy="32" r="9" fill="#0A0A0A"/><circle cx="78" cy="32" r="9" fill="#0A0A0A"/><ellipse cx="50" cy="58" rx="34" ry="30" fill="#00A2FF"/><circle cx="38" cy="50" r="4.5" fill="#000"/><circle cx="62" cy="50" r="4.5" fill="#000"/><ellipse cx="50" cy="63" rx="9" ry="6.5" fill="#000"/><path d="M38 78 Q50 82 62 78" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/></svg><b>Klk <i>Linux</i></b><nav><a href="#descargar">Descargar</a><a href="#requisitos">Requisitos</a><a href="#entornos">Entornos</a><a href="#instalar">Instalar</a><a href="#klkos">KlkOS</a></nav></div></header>
 <div class="wrap">
 <section class="hero">
@@ -118,4 +149,38 @@ const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script></body></html>
+</script>
+<script>
+(function(){
+  var intro=document.getElementById('intro'); if(!intro) return;
+  try{ if(sessionStorage.getItem('klk-intro')){ intro.remove(); return; } }catch(e){}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ intro.remove(); return; }
+  var cv=document.getElementById('rain'), ctx=cv.getContext('2d'), fs=16, cols=0, drops=[], timer=null;
+  var chars='01<>/{}[]();:=+*#Kk';
+  function size(){ cv.width=innerWidth; cv.height=innerHeight; cols=Math.ceil(cv.width/fs); drops=[]; for(var i=0;i<cols;i++) drops.push(Math.random()*-cv.height/fs); }
+  function draw(){
+    ctx.fillStyle='rgba(3,6,8,0.08)'; ctx.fillRect(0,0,cv.width,cv.height);
+    ctx.font=fs+'px monospace';
+    for(var i=0;i<cols;i++){
+      var ch=chars[Math.floor(Math.random()*chars.length)], y=drops[i]*fs;
+      ctx.fillStyle=Math.random()<.12?'#B9E8FF':'#00A2FF';
+      ctx.fillText(ch,i*fs,y);
+      if(y>cv.height && Math.random()>0.975) drops[i]=0;
+      drops[i]++;
+    }
+  }
+  function close(){
+    if(!intro.isConnected) return;
+    clearInterval(timer);
+    intro.classList.add('hide');
+    setTimeout(function(){ intro.remove(); }, 900);
+    try{ sessionStorage.setItem('klk-intro','1'); }catch(e){}
+  }
+  size(); addEventListener('resize',size);
+  timer=setInterval(draw,50);
+  setTimeout(close,3800);
+  intro.addEventListener('click',close);
+  addEventListener('keydown',function k(){ close(); removeEventListener('keydown',k); });
+})();
+</script>
+</body></html>
