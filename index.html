@@ -1,140 +1,120 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KlkOS - Windows 11 liteado pa PC malos</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;color:#fff;font-family:system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
-a{color:#00a2ff;text-decoration:none}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-.nav{position:sticky;top:0;background:rgba(0,0,0,.92);border-bottom:1px solid #222;z-index:10}
-.nav-in{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px}
-.logo pre{color:#00a2ff;font-family:monospace;font-size:6px;line-height:1.1;white-space:pre;margin:0}
-.logo b{font-size:22px}.logo b span{color:#00a2ff}
-.links{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;align-items:center}
-.btn{display:inline-block;background:#007bff;color:#fff!important;padding:10px 18px;border-radius:8px;font-weight:700;border:1px solid #007bff}
-.btn-ghost{background:transparent;border:1px solid #444;color:#fff!important}
-.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;padding:32px 0;align-items:start}
-@media(max-width:850px){.hero{grid-template-columns:1fr}}
-.badge{display:inline-block;border:1px solid #007bff;color:#00a2ff;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
-.hero-koala{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:11px;margin:16px 0 0}
-h1{font-size:64px;line-height:1;margin:8px 0 12px}h1 span{color:#00a2ff}
-h2{font-size:28px;margin:28px 0 10px}h3{font-size:17px;margin-bottom:6px}
-p{color:#bbb}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-.stat{border:1px solid #222;border-radius:10px;padding:12px 14px;min-width:130px;background:#050505}
-.stat b{font-size:20px;color:#fff;display:block}.stat span{font-size:12px;color:#888}
-.terminal{background:#0a0a0a;border:1px solid #222;border-radius:12px;overflow:hidden}
-.term-bar{background:#111;padding:8px 12px;font-size:12px;color:#888;display:flex;gap:6px;align-items:center}
-.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
-.term-body{padding:16px;display:grid;grid-template-columns:auto 1fr;gap:16px;font-family:monospace;font-size:12px;line-height:1.6}
-@media(max-width:550px){.term-body{grid-template-columns:1fr}}
-.koala{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:10px;margin:0}
-.term-lines{color:#ddd}.term-lines b{color:#00a2ff}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
-@media(max-width:550px){.grid{grid-template-columns:1fr}}
-.card{border:1px solid #222;border-radius:12px;padding:16px;background:#050505}.card p{font-size:14px}
-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
-th,td{border:1px solid #222;padding:10px;text-align:left}th{background:#0a0a0a;color:#00a2ff}
-ul{padding-left:20px;color:#bbb}
-.section{border-top:1px solid #222;padding:12px 0 20px}
-.video-box{border:1px solid #222;border-radius:12px;padding:20px;background:#050505;text-align:center}
-.footer{border-top:1px solid #222;padding:22px 20px;text-align:center;color:#777;font-size:13px}
-.footer pre{color:#00a2ff;font-family:monospace;white-space:pre;line-height:1.2;font-size:10px;margin:0 auto 10px;display:inline-block;text-align:left}
-.center{text-align:center}
-</style>
-</head>
-<body>
-<header class="nav"><div class="nav-in">
-<div class="logo"><pre>KKKK KKKK
-K  K K  K
-KKKK KKKK
-K  K K  K
-KKKK KKKK</pre><b>Klk<span>OS</span></b></div>
-<nav class="links"><a href="#inicio">Inicio</a><a href="#caracteristicas">Características</a><a href="#rendimiento">Rendimiento</a><a href="#toolbox">Klk Toolbox</a><a href="#ediciones">Ediciones</a><a href="#instalar">Instalar</a><a href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">TikTok @naibel_klkos</a><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a></nav>
-</div></header>
-<main class="wrap" id="inicio">
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Klk Linux v1.0 — Ligero, Rápido, Tuyo.</title><meta name="description" content="Klk Linux v1.0 By Naibel. Ligero, Rápido, Tuyo."><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#00A2FF;--blue2:#007BFF;--bg:#030608;--glass:rgba(255,255,255,.06);--line:rgba(255,255,255,.09)}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 500px at 50% -100px,rgba(0,162,255,.22),transparent 60%),radial-gradient(700px 400px at 90% 30%,rgba(0,123,255,.12),transparent 60%),#030608;color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(3,6,8,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.head{max-width:1020px;margin:0 auto;padding:13px 18px;display:flex;align-items:center;gap:10px}
+.logo-mini{width:34px;height:34px;flex:none}
+.head b{font-size:19px;letter-spacing:-.4px}.head b i{color:var(--blue);font-style:normal}
+.head nav{margin-left:auto;display:flex;gap:16px}.head nav a{color:#C7CFD9;font-size:13px;font-weight:600;padding:6px 10px;border-radius:99px;transition:.2s}.head nav a:hover{background:var(--glass);color:#fff}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 60px}
+.hero{padding:120px 0 30px;text-align:center;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 50% 20%,rgba(0,162,255,.18),transparent 70%);pointer-events:none}
+.koala-wrap{width:170px;height:170px;margin:0 auto 16px;position:relative}
+.koala-wrap svg{width:100%;height:100%;filter:drop-shadow(0 18px 32px rgba(0,162,255,.35));animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.pill{display:inline-flex;align-items:center;gap:7px;background:rgba(0,162,255,.12);border:1px solid rgba(0,162,255,.35);backdrop-filter:blur(8px);color:#8FD8FF;padding:7px 13px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.5px}
+.pill i{width:7px;height:7px;background:#00FF88;border-radius:50%;display:inline-block;box-shadow:0 0 10px #00FF88}
+h1{font-size:58px;line-height:.92;letter-spacing:-2px;margin:16px 0 12px}h1 em{color:var(--blue);font-style:normal;background:linear-gradient(90deg,#00A2FF,#00D4FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{max-width:640px;margin:0 auto;color:#C7CFD9;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0}
+.stat{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);border-radius:16px;padding:16px;text-align:center;transition:.3s}.stat:hover{transform:translateY(-3px);border-color:rgba(0,162,255,.5)}
+.stat b{font-size:24px;display:block}.stat span{color:#9AA4B0;font-size:12px}
+.btn{display:flex;justify-content:space-between;align-items:center;gap:12px;background:linear-gradient(135deg,#00A2FF,#007BFF);color:#000;padding:18px 20px;border-radius:16px;font-weight:800;margin:14px 0;box-shadow:0 14px 30px rgba(0,162,255,.28);transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(0,162,255,.4)}.btn small{display:block;font-weight:600;font-size:12px;opacity:.75}
+h2{font-size:28px;letter-spacing:-.6px;margin:52px 0 12px;display:flex;align-items:center;gap:12px}h2:before{content:"";width:9px;height:28px;background:linear-gradient(#00A2FF,#007BFF);border-radius:99px}
+p{color:#D3D9E0;font-size:15px}.mut{color:#9AA4B0;font-size:13px}
+.card{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);border-radius:18px;padding:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.env{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:16px;padding:16px;transition:.25s}.env:hover{transform:translateY(-3px);border-color:rgba(0,162,255,.45)}
+.tag{display:inline-block;background:rgba(0,162,255,.14);border:1px solid rgba(0,162,255,.3);color:#8FD8FF;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;margin-top:8px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14px}th,td{padding:12px;text-align:left}th{background:rgba(255,255,255,.07)}td{border-top:1px solid var(--line);background:rgba(255,255,255,.03)}
+ol{counter-reset:s;list-style:none;padding:0}ol li{position:relative;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:14px;padding:14px 14px 14px 50px;margin:8px 0;transition:.2s}ol li:hover{border-color:rgba(0,162,255,.4)}ol li:before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:27px;height:27px;background:linear-gradient(135deg,#00A2FF,#007BFF);color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.kbd{background:rgba(255,255,255,.09);border:1px solid var(--line);border-bottom-width:2px;padding:2px 7px;border-radius:6px;font-size:12px;font-family:monospace;color:#fff}
+.warn{background:rgba(255,60,60,.07);border:1px solid rgba(255,80,80,.25);backdrop-filter:blur(10px);border-radius:18px;padding:17px}.warn b{color:#FF6B6B}
+details{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:12px;padding:12px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--line);padding:24px 16px;text-align:center;color:#9AA4B0;font-size:13px;background:rgba(255,255,255,.02)}
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(22px) scale(.98);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+/* Btop mock - hecho en codigo, no imagen */
+.terminal{background:#0A0F14;border:1px solid #1E2A33;border-radius:16px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.term-head{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#11161C;border-bottom:1px solid #1E2A33}.dot{width:10px;height:10px;border-radius:50%}.term-head span{margin-left:8px;font-family:monospace;font-size:12px;color:#8A97A5}
+.term-body{padding:14px;font-family:ui-monospace,SFMono,Menlo,monospace;font-size:12.5px;line-height:1.6}
+.bar-row{display:flex;align-items:center;gap:10px;margin:5px 0}.bar-row label{width:70px;color:#9AA4B0;flex:none}.bar{flex:1;height:10px;background:#1A242E;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#00A2FF,#00FF88);border-radius:99px}
+.cpu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}.cpu{font-size:11px;color:#8A97A5}.cpu b{color:#fff}
+.proc{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:12px}
+@media(max-width:640px){h1{font-size:36px}.head nav{display:none}.stats{grid-template-columns:1fr 1fr}.grid3,.grid2{grid-template-columns:1fr}.hero{padding-top:100px}}
+</style></head><body>
+<header id="hdr"><div class="head"><svg class="logo-mini" viewBox="0 0 100 100"><circle cx="22" cy="32" r="18" fill="#00A2FF"/><circle cx="78" cy="32" r="18" fill="#00A2FF"/><circle cx="22" cy="32" r="9" fill="#0A0A0A"/><circle cx="78" cy="32" r="9" fill="#0A0A0A"/><ellipse cx="50" cy="58" rx="34" ry="30" fill="#00A2FF"/><circle cx="38" cy="50" r="4.5" fill="#000"/><circle cx="62" cy="50" r="4.5" fill="#000"/><ellipse cx="50" cy="63" rx="9" ry="6.5" fill="#000"/><path d="M38 78 Q50 82 62 78" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/></svg><b>Klk <i>Linux</i></b><nav><a href="#descargar">Descargar</a><a href="#requisitos">Requisitos</a><a href="#entornos">Entornos</a><a href="#instalar">Instalar</a><a href="#klkos">KlkOS</a></nav></div></header>
+<div class="wrap">
 <section class="hero">
-<div>
-<span class="badge">KlkOS - Windows 11 liteado</span>
-<pre class="hero-koala">  KKKK     KKKK
- K    K   K    K
-K  K  K   K  K  K
-K  K  KKKKK  K  K
-K  K  K   K  K  K
- K  K  K K  K  K
-  KKKK  KKK  KKKK</pre>
-<h1>Klk<span>OS</span></h1>
-<p><b style="color:#fff">Windows 11 liteado pa PC malos como el mío.</b><br>Solo lo esencial pa arrancar, sin bloat, sin cuento. 55 procesos, 1.2GB en idle, 12GB instalado.</p>
-<div class="stats"><div class="stat"><b>55 procesos</b><span>en idle, solo lo esencial</span></div><div class="stat"><b>1.2GB en idle</b><span>en reposo, sin abrir nada</span></div><div class="stat"><b>12GB instalado</b><span>recién instalado en el disco</span></div></div>
-<p><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a> &nbsp; <a class="btn btn-ghost" href="#ediciones">Ver Ediciones</a></p>
-<p style="font-size:13px;margin-top:12px">hola esta es mi pagina, aqui esta KlkOS pa pc malos como el mio xD</p>
+<div class="koala-wrap reveal visible">
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="kblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00C2FF"/><stop offset="1" stop-color="#007BFF"/></linearGradient><radialGradient id="ear" cx="50%" cy="50%"><stop offset="0" stop-color="#00A2FF"/><stop offset="1" stop-color="#005BBB"/></radialGradient></defs>
+<!-- orejas -->
+<circle cx="38" cy="52" r="38" fill="url(#ear)"/><circle cx="162" cy="52" r="38" fill="url(#ear)"/>
+<circle cx="38" cy="52" r="19" fill="#05080A"/><circle cx="162" cy="52" r="19" fill="#05080A"/>
+<circle cx="38" cy="52" r="10" fill="#00A2FF" opacity=".25"/><circle cx="162" cy="52" r="10" fill="#00A2FF" opacity=".25"/>
+<!-- cabeza -->
+<ellipse cx="100" cy="115" rx="72" ry="66" fill="url(#kblue)"/>
+<ellipse cx="100" cy="115" rx="72" ry="66" fill="url(#kblue)" opacity=".9"/>
+<!-- sombra ligera -->
+<ellipse cx="100" cy="140" rx="50" ry="18" fill="#000" opacity=".08"/>
+<!-- ojos normales, sin pestañas -->
+<circle cx="72" cy="102" r="9" fill="#05080A"/><circle cx="128" cy="102" r="9" fill="#05080A"/>
+<circle cx="75" cy="99" r="2.5" fill="#fff" opacity=".9"/><circle cx="131" cy="99" r="2.5" fill="#fff" opacity=".9"/>
+<!-- nariz -->
+<path d="M88 122 Q100 116 112 122 Q112 136 100 140 Q88 136 88 122 Z" fill="#05080A"/>
+<!-- boca normal, linea recta, ni sonriendo ni enojado -->
+<path d="M70 152 L130 152" stroke="#05080A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M100 140 L100 152" stroke="#05080A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
 </div>
-<div class="terminal"><div class="term-bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>&nbsp; naibel@klkos: ~/fastfetch</div><div class="term-body"><pre class="koala">  KKKK     KKKK
- K    K   K    K
-K  K  K   K  K  K
-K  K  KKKKK  K  K
-K  K  K   K  K  K
- K  K  K K  K  K
-  KKKK  KKK  KKKK
-       KlkOS</pre><div class="term-lines"><b>naibel@klkos</b><br>-------------<br><b>OS:</b> KlkOS 11 Pro<br><b>Host:</b> Acer Aspire A114-33<br><b>Kernel:</b> Windows 11<br><b>CPU:</b> Intel Celeron N4500 (2) @ 2.80GHz<br><b>GPU:</b> Intel UHD Graphics<br><b>Memory:</b> 1.2GB / 8GB<br><b>Processes:</b> 55<br><b>Disk:</b> 12GB / 116GB<br><b>DE:</b> Windows<br><b>WM:</b> DWM<br><br><span style="color:#00a2ff">LIGHTWEIGHT. OPTIMIZED. YOURS.</span></div></div></div>
+<span class="pill"><i></i> v1.0 • BY NAIBEL • 2.9GB</span>
+<h1>Klk Linux<br><em>Ligero, Rápido, Tuyo.</em></h1>
+<p class="sub">Sin shells. Sin bloatware. Puro rendimiento. Basado en Arch + kernel CachyOS. Como instalar Windows: fácil, rápido, ligero, tuyo. 0 errores.</p>
+<div class="stats"><div class="stat reveal visible"><b>2.9GB</b><span>ISO</span></div><div class="stat reveal visible"><b>6</b><span>Entornos</span></div><div class="stat reveal visible"><b>5</b><span>Logins</span></div><div class="stat reveal visible"><b>750MB</b><span>LXQt reposo</span></div></div>
 </section>
-<section class="section" id="caracteristicas">
-<h2>Características</h2>
-<div class="grid">
-<div class="card"><h3>Ultra Ligero</h3><p>55 procesos, 1.2GB en idle, 12GB instalado. Solo lo esencial pa arrancar.</p></div>
-<div class="card"><h3>Sin Bloat</h3><p>Sin Edge, sin Copilot, sin Telemetría pesada. Sin apps que nadie usa.</p></div>
-<div class="card"><h3>Arranque Limpio y Rápido</h3><p>Solo procesos esenciales, prende rápido y sobra RAM pa jugar.</p></div>
-<div class="card"><h3>Probado, no inventado</h3><p>Probado en Acer Aspire A114-33, Celeron N4500, 8GB RAM, eMMC 116GB.</p></div>
-</div>
+
+<section id="descargar" class="reveal"><h2>Descargar</h2><div class="card"><p><b>Una sola opción.</b> La oficial.</p><a class="btn" href="https://drive.google.com/file/d/18RZapJdeIa9FcyNpId9wheXN2sUceG6t/view?usp=drive_link"><span>Klk-Linux-v1.0-By-Naibel.iso<small>Drive • 2.9GB • USB 4GB o más</small></span><span style="font-size:22px">↓</span></a><p class="mut">Archivo: <b style="color:#fff">Klk-Linux-v1.0-By-Naibel.iso</b></p></div></section>
+
+<section id="requisitos" class="reveal"><h2>Requisitos</h2><table><tr><th></th><th>Mínimo</th><th>Recomendado</th></tr><tr><td>RAM</td><td><b>2GB</b></td><td><b>4GB</b></td></tr><tr><td>Disco</td><td><b>20GB</b></td><td><b>64GB</b></td></tr><tr><td>USB</td><td colspan="2"><b>4GB</b> — ISO pesa 2.9GB</td></tr><tr><td>PC</td><td colspan="2">64 bits, UEFI, teclado Latino (latam)</td></tr></table></section>
+
+<section class="reveal"><h2>Prueba real — hecha en código</h2><p class="mut" style="margin-bottom:12px">No es foto, es la prueba recreada en código, como btop en LXQt.</p>
+<div class="terminal">
+<div class="term-head"><span class="dot" style="background:#FF5F57"></span><span class="dot" style="background:#FEBC2E"></span><span class="dot" style="background:#28C840"></span><span>btop — klk@klk-linux — LXQt</span></div>
+<div class="term-body">
+<div style="display:flex;justify-content:space-between;color:#fff"><b>Celeron N4500 • 2 cores • 2.80GHz</b><span style="color:#00FF88">CPU 1% • Load 0.01</span></div>
+<div class="cpu-grid"><div class="cpu">CPU 0 <b>1%</b><div class="bar"><i style="width:2%"></i></div></div><div class="cpu">CPU 1 <b>1%</b><div class="bar"><i style="width:2%"></i></div></div><div class="cpu">CPU 2 <b>0%</b><div class="bar"><i style="width:1%"></i></div></div><div class="cpu">CPU 3 <b>1%</b><div class="bar"><i style="width:2%"></i></div></div></div>
+<div class="bar-row"><label>MEM</label><div class="bar"><i style="width:10%"></i></div><span>750MB / 7.55GB</span></div>
+<div class="bar-row"><label>DISK</label><div class="bar"><i style="width:45%;background:linear-gradient(90deg,#00A2FF,#FFAA00)"></i></div><span>8.45GB / 18.7GB</span></div>
+<div class="bar-row"><label>SWAP</label><div class="bar"><i style="width:0%"></i></div><span>0B — sin swap, puro rendimiento</span></div>
+<div style="margin-top:10px;color:#8A97A5">PROCESOS • 55 en KlkOS / ~120 en Klk Linux</div>
+<div class="proc"><span>lxqt-panel</span><span>45MB</span></div>
+<div class="proc"><span>ghostty</span><span>78MB</span></div>
+<div class="proc"><span>btop</span><span>12MB</span></div>
+<div class="proc"><span>pipewire</span><span>18MB</span></div>
+<div style="margin-top:8px;color:#00FF88">✓ 750MB RAM • 1% CPU • Sin bloqueo al cerrar tapa • Sin suspensión</div>
+</div></div>
 </section>
-<section class="section" id="rendimiento">
-<h2>KlkOS te da un Windows completo, sin lo que te frena</h2>
-<ul><li>Procesos esenciales solamente</li><li>Plan de energía al máximo cuando está enchufado</li><li>Memoria optimizada pa 8GB</li><li>Sin servicios que te comen CPU</li></ul>
-</section>
-<section class="section" id="toolbox">
-<h2>Klk Toolbox</h2>
-<p><b style="color:#fff">Un script en tu escritorio, como Ghost Spectre Toolbox.</b></p>
-<p>Klk Toolbox no es una app ni un enlace, es un script que viene en el escritorio de KlkOS, como el de Ghost Spectre. Ahí mismo puedes instalar navegadores, instalar dependencias y aplicar tweaks extras. Viene en el sistema, no tienes que descargarlo aparte.</p>
-<ul><li>Script en el escritorio, no una app</li><li>Instalar navegadores</li><li>Instalar dependencias</li><li>Aplicar tweaks extras</li><li>Viene en el sistema, no es un enlace</li></ul>
-<p style="font-size:13px;color:#888">Lo encuentras en el escritorio cuando instalas KlkOS.</p>
-</section>
-<section class="section" id="ediciones">
-<h2>Ediciones</h2>
-<table><tr><th>Edición</th><th>Build</th><th>Tamaño</th><th>Estado</th></tr><tr><td><b>KlkOS 11 Pro</b></td><td>v1.0 - 55 procesos</td><td>12GB instalado</td><td>Disponible</td></tr></table>
-<ul><li>Plan de energía KlkOS incluido</li><li>Anti-cheat friendly</li><li>Klk Toolbox incluido en el escritorio</li></ul>
-<p><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar KlkOS</a> &nbsp; <a href="https://drive.google.com/uc?export=download&id=1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk" target="_blank" rel="noopener">Descarga directa</a></p>
-</section>
-<section class="section">
-<h2>Mira el video</h2>
-<div class="video-box"><p><b style="color:#fff">Video hecho con CapCut IA, ya publicado en TikTok @naibel_klkos.</b></p><p>El video no va dentro de la página pa que GitHub no de errores, míralo en TikTok.</p><p style="margin-top:12px"><a class="btn" href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">Ver en TikTok @naibel_klkos</a></p><p style="font-size:13px;margin-top:10px">KlkOS - LIGHTWEIGHT. OPTIMIZED. YOURS. - COMING SOON. - CREATED BY Naibel</p></div>
-</section>
-<section class="section" id="instalar">
-<h2>Cómo se instala</h2>
-<p><b style="color:#fff">1.</b> Descarga la ISO desde Drive<br><b style="color:#fff">2.</b> Pásala a USB con Ventoy o Rufus<br><b style="color:#fff">3.</b> Bootea del USB e instala normal como Windows 11</p>
-<p style="font-size:13px">Haz respaldo antes, instalación limpia.</p>
-<h2>Changelogs</h2>
-<p><b style="color:#fff">KlkOS v1.0</b> - 55 procesos, 1.2GB idle, 12GB instalado, primer release estable.</p>
-</section>
-<section class="section center">
-<h2>Descargar KlkOS</h2>
-<p>El link oficial de Drive, ya está listo.</p>
-<p style="margin-top:14px"><a class="btn" href="https://drive.google.com/file/d/1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk/view?usp=sharing" target="_blank" rel="noopener">Descargar desde Drive</a> &nbsp; <a class="btn btn-ghost" href="https://drive.google.com/uc?export=download&id=1zcNRZOeQZRdxCw25ahvzbfjYXK5pEUAk" target="_blank" rel="noopener">Descarga directa</a></p>
-</section>
-</main>
-<footer class="footer">
-<pre>  KKKK     KKKK
- K    K   K    K
-K  K  K   K  K  K
-K  K  KKKKK  K  K
-K  K  K   K  K  K
- K  K  K K  K  K
-  KKKK  KKK  KKKK</pre>
-<p>KlkOS - hecho por Naibel - neo-klkos.github.io - Klk pa PC malos<br>TikTok: @naibel_klkos - <a href="https://www.tiktok.com/@naibel_klkos" target="_blank" rel="noopener">tiktok.com/@naibel_klkos</a></p>
-</footer>
-</body>
-</html>
+
+<section id="entornos" class="reveal"><h2>6 entornos</h2><p>Eliges 1 en Calamares. No se instalan todos.</p><div class="grid3" style="margin-top:12px"><div class="env"><b>KDE Plasma</b><p>Completo, cómodo, si vienes de Windows.</p><span class="tag">RECOMENDADO</span></div><div class="env"><b>Hyprland</b><p>Tiling, rápido, Ghostty + Waybar.</p><span class="tag">RENDIMIENTO</span></div><div class="env"><b>XFCE</b><p>Ligero, clásico, estable.</p><span class="tag">LIGERO</span></div><div class="env"><b>COSMIC</b><p>Moderno, limpio.</p><span class="tag">MODERNO</span></div><div class="env"><b>LXQt</b><p>El más ligero. 750MB reposo.</p><span class="tag">PC MALOS</span></div><div class="env"><b>Cinnamon</b><p>Cómodo, parecido a Windows.</p><span class="tag">CÓMODO</span></div></div><h2 style="font-size:20px">5 logins</h2><p>Eliges 1. Solo queda activo el elegido.</p><div class="grid2" style="margin-top:12px"><div class="card"><b>SDDM</b><p>Recomendado, ligero.</p></div><div class="card"><b>GDM</b><p>El de GNOME.</p></div><div class="card"><b>Plasma Login</b><p>Pa KDE.</p></div><div class="card"><b>LXDM</b><p>Ultraligero.</p></div><div class="card"><b>Ly</b><p>Terminal, mínimo.</p></div><div class="card"><b>Sin shells</b><p>Nada de shells desktop se inicia.</p></div></div></section>
+
+<section id="instalar" class="reveal"><h2>Instalar con Calamares</h2><ol><li><b>Descarga</b> Klk-Linux-v1.0-By-Naibel.iso desde Drive.</li><li><b>Pásala a USB 4GB+</b> con Ventoy o Rufus.</li><li><b>Bootea</b> desde USB (F12 / ESC / F2).</li><li><b>Modo Live:</b> arranca en KDE Plasma, abre Calamares.</li><li><b>Idioma / teclado:</b> Español, teclado Latino (latam).</li><li><b>Disco:</b> Borrar disco e instalar (recomendado) o manual.</li><li><b>Entorno:</b> elige 1 de 6.</li><li><b>Login:</b> elige 1 de 5.</li><li><b>Packages:</b> opcional, todos sin seleccionar.</li><li><b>Instalar:</b> espera, sin errores, como instalar Windows.</li><li><b>Quita USB y reinicia.</b></li><li><b>Listo:</b> entras directo a Klk Linux. Sin menú de shells, sin reinicio extra. Abre Welcome, usa Klk Toolbox.</li></ol><div class="card" style="margin-top:12px"><b>Atajos</b><p style="margin-top:6px"><span class="kbd">SUPER + Enter</span> Ghostty &nbsp; <span class="kbd">SUPER + Q</span> cerrar &nbsp; <span class="kbd">SUPER + 1/2/3</span> escritorios &nbsp; <span class="kbd">SUPER + Shift + E</span> salir</p><p style="margin-top:10px"><b style="color:#fff">Klk Toolbox</b> es script en escritorio, como Ghost Spectre Toolbox. <b style="color:#fff">Welcome</b> se abre sola al iniciar, con “No mostrar al iniciar”, con neo-klkos.github.io.</p></div></section>
+
+<section class="reveal"><h2>Rendimiento, no lo bonito</h2><div class="card"><p>Klk Linux está enfocada en rendimiento, por eso se sacaron los shells. Nada de shells desktop se inicia. Sin zram/swap por defecto, sin bloqueo ni suspensión, solo servicios necesarios. Base Arch, kernel linux-cachyos, squashfs zstd 15.</p></div></section>
+
+<section id="klkos" class="reveal"><h2>KlkOS — Legado</h2><div class="warn"><b>⚠ KlkOS NO TIENE SOPORTE</b><p style="margin-top:6px">Se dejó por Klk Linux. Ya no se actualiza. Datos viejos: Windows 11, 55 procesos, 1.2GB idle, 12GB instalado. No descargar recomendado, migra a Klk Linux.</p></div></section>
+
+<section class="reveal"><h2>FAQ</h2><details><summary>¿Por qué la ISO pesa 2.9GB?</summary><p>Porque trae 6 entornos, 5 logins, Calamares y base Arch completa.</p></details><details><summary>¿Necesito USB de 4GB?</summary><p>Sí, porque la ISO pesa 2.9GB.</p></details><details><summary>¿Tiene shells?</summary><p>No. Se sacaron por rendimiento. Nada de shells desktop se inicia.</p></details><details><summary>¿Cómo instalo?</summary><p>Con Calamares, pasos arriba, como instalar Windows.</p></details><details><summary>¿Dónde sigo a Naibel?</summary><p>TikTok @naibel_klkos • Web neo-klkos.github.io</p></details></section>
+</div><footer><b style="color:#fff">Klk Linux</b> • Ligero, Rápido, Tuyo.<br>By Naibel • @naibel_klkos • neo-klkos.github.io<br><span class="mut">Klk-Linux-v1.0-By-Naibel.iso • 2.9GB • Sin imágenes, todo en código</span></footer>
+<script>
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>{hdr.classList.toggle('scrolled',scrollY>10)},{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
