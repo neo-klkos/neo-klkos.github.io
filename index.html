@@ -41,9 +41,77 @@ footer{border-top:1px solid var(--line);padding:38px 0 45px;background:#040813}.
 @media(max-width:700px){.shell{width:min(100% - 34px,var(--max))}.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.navlinks{width:100%;overflow-x:auto;padding-bottom:4px}.navlinks a{white-space:nowrap}.hero{grid-template-columns:1fr;padding:65px 0 60px;min-height:0}.hero-art{min-height:340px;grid-row:1}.hero-copy-wrap{text-align:center}.hero-copy{margin:auto;font-size:15px}.hero-actions{justify-content:center}.microcopy{text-align:center}.metrics{grid-template-columns:1fr 1fr;margin:0}.metric{padding:18px;border-bottom:1px solid var(--line)}.metric:nth-child(2){border-right:0}.metric:nth-child(3),.metric:nth-child(4){border-bottom:0}.metric strong{font-size:25px}section{padding:78px 0}.manifesto,.env-layout,.proof,.install{grid-template-columns:1fr;gap:25px}.manifesto-mark{position:static;font-size:70px}.feature-grid{grid-template-columns:1fr 1fr}.feature{min-height:205px;padding:20px}.env-note,.install-aside{position:static}.specs{grid-template-columns:1fr}.status-panel{grid-template-columns:1fr}.status-label{justify-self:start}}
 @media(max-width:460px){h1{font-size:51px;letter-spacing:-3.5px}.hero-art{min-height:290px}.koala-stage{width:245px}.orbit-label{font-size:8px}.feature-grid,.env-grid{grid-template-columns:1fr}.feature{min-height:0}.footer-inner{align-items:flex-start;flex-direction:column}.termcontent{padding:16px;font-size:10px}.section-title{letter-spacing:-1.8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* KLK EXPERIENCE LAYER */
+:root{--electric:#278cff;--aqua:#5ee7ff}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:#030711}
+body:before{background:radial-gradient(ellipse at 50% -20%,rgba(19,100,230,.34),transparent 48%),radial-gradient(ellipse at 5% 48%,rgba(0,189,255,.09),transparent 28%),radial-gradient(ellipse at 100% 78%,rgba(28,86,255,.11),transparent 32%),linear-gradient(180deg,#030711,#071124 52%,#030711)}
+body:after{opacity:.14;background-size:36px 36px;mask-image:linear-gradient(to bottom,#000,transparent 78%)}
+::selection{background:#168cff;color:white}
+#scroll-progress{position:fixed;z-index:80;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#168cff,#63e7ff);box-shadow:0 0 18px #38baff;transition:width .08s linear}
+#ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.ambient-blob{position:absolute;width:38vw;aspect-ratio:1;border-radius:50%;filter:blur(90px);opacity:.10;background:#087cff;animation:blob-drift 22s ease-in-out infinite alternate}
+.ambient-blob.b1{top:12%;left:-22%}.ambient-blob.b2{right:-22%;top:48%;background:#00b9ff;animation-delay:-9s}
+@keyframes blob-drift{to{transform:translate(12vw,8vh) scale(1.22)}}
+header{background:rgba(3,7,17,.76);border-bottom-color:#7bbaff20;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(3,7,17,.94);box-shadow:0 12px 45px #0007}
+.nav{height:82px}
+.brand svg{transition:transform .5s cubic-bezier(.2,.8,.2,1)}.brand:hover svg{transform:rotate(-9deg) scale(1.08)}
+.navlinks a{position:relative}.navlinks a:not(.nav-cta):after{content:"";position:absolute;left:13px;right:13px;bottom:5px;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .25s}.navlinks a:hover:after{transform:scaleX(1)}
+.hero{min-height:730px;padding-top:85px;padding-bottom:100px}
+.hero:before{content:"";position:absolute;inset:7% -15% 0 22%;pointer-events:none;background:radial-gradient(ellipse at 60% 45%,#0c64d51b,transparent 55%);filter:blur(22px)}
+.eyebrow{border-color:#54baff55;background:linear-gradient(110deg,#0b2441cc,#071529cc);box-shadow:0 0 35px #168cff12}
+h1{font-size:clamp(54px,8vw,100px);letter-spacing:-6.5px;line-height:.94}
+h1 .gradient{background-size:200% 100%;animation:gradient-flow 7s ease infinite}
+@keyframes gradient-flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero-copy{font-size:16px;max-width:590px}
+.hero-art{min-height:520px}
+.orbit{width:min(480px,95%);border-color:#43a9ff38;box-shadow:inset 0 0 100px #0c5db51b,0 0 110px #087cff18}
+.orbit:before{border-color:#4ab8ff32}.orbit:after{border-color:#4ab8ff55}
+.koala-stage{width:min(345px,75vw);background:radial-gradient(circle,#0c79d95c,transparent 69%);animation:float 5.4s ease-in-out infinite}
+.koala-stage:before{content:"";position:absolute;inset:5%;border-radius:50%;border:1px solid #62d8ff20;animation:pulse-ring 4s ease-out infinite}
+.koala-stage:after{content:"";position:absolute;inset:-5%;border-radius:50%;border:1px dashed #62d8ff30;animation:spin 35s linear infinite}
+.koala-stage svg{position:relative;z-index:1;filter:drop-shadow(0 28px 48px #007fff88)}
+@keyframes pulse-ring{0%{transform:scale(.88);opacity:.7}100%{transform:scale(1.18);opacity:0}}
+.spark{animation:sparkle 2.8s ease-in-out infinite alternate}.spark.s2{animation-delay:-1.1s}.spark.s3{animation-delay:-2s}
+@keyframes sparkle{to{opacity:.25;transform:scale(.55)}}
+.button{position:relative;overflow:hidden}.button:before{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(105deg,transparent,#ffffff45,transparent);transition:transform .7s}.button:hover:before{transform:translateX(120%)}
+.primary{box-shadow:0 12px 35px #087cff3b,0 0 0 1px #a8edff33 inset}
+.metrics{backdrop-filter:blur(16px);box-shadow:0 25px 70px #0004}
+.metric strong{background:linear-gradient(100deg,#f3fbff,#66d9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{position:relative}.section-kicker{letter-spacing:2.4px}.section-title{font-size:clamp(35px,5vw,58px)}
+.feature,.env-card,.spec-card,.terminal,.status-panel{box-shadow:0 15px 55px #0002}
+.feature{background:linear-gradient(145deg,#0e1c33ed,#071020f5)}.feature-icon{box-shadow:0 8px 22px #087cff22}
+.feature:nth-child(2n){background:linear-gradient(145deg,#0c1a30,#081323)}
+.env-card:hover,.feature:hover{box-shadow:0 22px 60px #001b3f88,0 0 0 1px #51baff22 inset}
+.status-panel{position:relative;overflow:hidden}
+.status-panel:after{content:"";position:absolute;width:320px;height:320px;right:-180px;top:-210px;border-radius:50%;border:1px solid #50c5ff30;box-shadow:0 0 0 30px #50c5ff08,0 0 0 65px #50c5ff06;pointer-events:none}
+#release-v2{padding-top:20px}
+.release-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.release-card{position:relative;overflow:hidden;padding:30px;border-radius:20px;border:1px solid #ffffff17;background:linear-gradient(145deg,#0d1b31,#07101f);min-height:245px}
+.release-card.available{border-color:#45c9a755;background:radial-gradient(ellipse at 100% 0%,#1a9b7530,transparent 55%),linear-gradient(145deg,#0d1b31,#07101f)}
+.release-card.development{border-color:#398fff55;background:radial-gradient(ellipse at 100% 0%,#126bd02b,transparent 55%),linear-gradient(145deg,#0d1b31,#07101f)}
+.release-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:99px;font:10px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;background:#ffffff0a;border:1px solid #ffffff20;color:#d7eaff}
+.release-dot{width:7px;height:7px;border-radius:50%;background:#57e0a8;box-shadow:0 0 12px #57e0a8}
+.development .release-dot{background:#60bdff;box-shadow:0 0 12px #60bdff;animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.35}}
+.release-card h3{font-size:30px;letter-spacing:-1.4px;margin:24px 0 8px}
+.release-card p{font-size:13px;line-height:1.8;color:#9aacc5;max-width:480px}
+.release-card .release-foot{font:10px 'DM Mono',monospace;color:#6f88a8;margin-top:20px;letter-spacing:.7px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.08s}.reveal-delay-2{transition-delay:.16s}.reveal-delay-3{transition-delay:.24s}
+#back-top{position:fixed;right:22px;bottom:22px;z-index:50;width:46px;height:46px;border-radius:14px;border:1px solid #58baff55;background:#09172aef;color:#bdeaff;font-size:20px;display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;cursor:pointer;box-shadow:0 12px 30px #0007}
+#back-top.show{opacity:1;visibility:visible;transform:translateY(0)}#back-top:hover{background:#12345a;transform:translateY(-4px)}
+@media(max-width:700px){.hero{padding-top:40px}.hero-art{min-height:315px}.hero:before{inset:0}.nav{gap:8px}.navlinks{scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.release-grid{grid-template-columns:1fr}.release-card{min-height:0}.ambient-blob{width:70vw;filter:blur(65px)}}
+@media(max-width:460px){h1{font-size:clamp(48px,13vw,62px);letter-spacing:-4px}.hero-art{min-height:270px}.koala-stage{width:225px}.metric{padding:16px}.metric strong{font-size:23px}#back-top{right:14px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}#ambient,.ambient-blob{display:none}}
+
 </style>
 </head>
 <body>
+<div id="scroll-progress" aria-hidden="true"></div><div id="ambient" aria-hidden="true"><i class="ambient-blob b1"></i><i class="ambient-blob b2"></i></div>
 <div class="topline"></div>
 <header><div class="shell nav">
 <a class="brand" href="#inicio" aria-label="Klk Linux, inicio">
@@ -68,7 +136,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 45px;background:#040813}.
 </section>
 <div class="metrics"><div class="metric"><strong>2.9 GB</strong><span>Imagen ISO v1.0</span></div><div class="metric"><strong>6</strong><span>Entornos disponibles</span></div><div class="metric"><strong>5</strong><span>Gestores de sesión</span></div><div class="metric"><strong>2 GB</strong><span>RAM mínima declarada</span></div></div>
 <section id="filosofia">
-<div class="manifesto"><div><div class="section-kicker">01 / La idea</div><div class="manifesto-mark">NO<br>WASTE.</div></div><div><p class="manifesto-text">No necesitas el ordenador más nuevo para volver a empezar. Necesitas un sistema que <em>respete tus recursos</em>, reduzca lo innecesario y te deje decidir cómo trabajar.</p><p class="manifesto-note">Klk Linux es un proyecto independiente en desarrollo. No pretende competir por tener más efectos o más procesos: busca ofrecer una base ligera, flexible y accesible para equipos que suelen quedarse atrás.</p></div></div>
+<div class="manifesto"><div><div class="section-kicker">01 / La idea</div><div class="manifesto-mark">NO<br>WASTE.</div></div><div><p class="manifesto-text">No necesitas el ordenador más nuevo para volver a empezar. Necesitas un sistema que <em>respete tus recursos</em>, reduzca lo innecesario y te deje decidir cómo trabajar.</p><p class="manifesto-note">Klk Linux v1.0 ya está disponible. Es la primera versión pública de un proyecto independiente creado para ofrecer una base ligera, flexible y accesible a equipos que suelen quedarse atrás. La siguiente etapa, Klk Linux v2.0, está actualmente en desarrollo.</p></div></div>
 </section>
 <section id="caracteristicas">
 <div class="section-head"><div class="section-kicker">02 / Diseño del sistema</div><h2 class="section-title">Menos ruido.<br>Más control.</h2><p class="section-lead">Una selección de componentes pensada para que el usuario elija su experiencia sin cargar el equipo con seis escritorios al mismo tiempo.</p></div>
@@ -96,7 +164,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 45px;background:#040813}.
 <section id="requisitos">
 <div class="section-head"><div class="section-kicker">04 / Compatibilidad</div><h2 class="section-title">Hecho para equipos<br>que aún tienen camino.</h2><p class="section-lead">Estos son los requisitos publicados para Klk Linux v1.0. El rendimiento real depende del procesador, almacenamiento, controladores y entorno elegido.</p></div>
 <div class="specs"><article class="spec-card"><h3>Requisitos del sistema</h3><div class="spec-row"><span>Arquitectura</span><strong>64 bits (x86_64)</strong></div><div class="spec-row"><span>Memoria mínima</span><strong>2 GB RAM</strong></div><div class="spec-row"><span>Memoria recomendada</span><strong>4 GB RAM</strong></div><div class="spec-row"><span>Almacenamiento mínimo</span><strong>20 GB</strong></div><div class="spec-row"><span>Almacenamiento recomendado</span><strong>64 GB</strong></div><p class="spec-foot">UEFI recomendado. Se requiere una unidad USB de 4 GB o más para crear el medio de instalación.</p></article>
-<article class="spec-card"><h3>Detalles de la versión</h3><div class="spec-row"><span>Versión</span><strong>Klk Linux v1.0</strong></div><div class="spec-row"><span>Base</span><strong>Arch Linux</strong></div><div class="spec-row"><span>Kernel</span><strong>linux-cachyos</strong></div><div class="spec-row"><span>Instalador</span><strong>Calamares</strong></div><div class="spec-row"><span>Tamaño ISO</span><strong>2.9 GB</strong></div><p class="spec-foot">Consulta las notas de la versión antes de instalar. El proyecto continúa en desarrollo.</p></article></div>
+<article class="spec-card"><h3>Detalles de la versión</h3><div class="spec-row"><span>Versión</span><strong>Klk Linux v1.0</strong></div><div class="spec-row"><span>Base</span><strong>Arch Linux</strong></div><div class="spec-row"><span>Kernel</span><strong>linux-cachyos</strong></div><div class="spec-row"><span>Instalador</span><strong>Calamares</strong></div><div class="spec-row"><span>Tamaño ISO</span><strong>2.9 GB</strong></div><p class="spec-foot">Klk Linux v1.0 está disponible. Consulta las notas de esta versión antes de instalar.</p></article></div>
 </section>
 <section>
 <div class="proof"><div class="proof-copy"><div class="section-kicker">05 / Transparencia</div><h2 class="section-title">Los datos<br>también importan.</h2><p>El proyecto presenta una demostración recreada en código de una sesión LXQt. Sirve para ilustrar el tipo de información que se quiere mostrar, pero no es una captura directa ni una medición verificable del sistema.</p><div class="proof-warning">Importante: los valores de esta terminal son ilustrativos. No deben interpretarse como una prueba independiente ni como una garantía de rendimiento para todos los equipos.</div></div>
@@ -115,9 +183,9 @@ footer{border-top:1px solid var(--line);padding:38px 0 45px;background:#040813}.
 </div></div>
 </section>
 <section id="descargar">
-<div class="status-panel"><div><div class="section-kicker">07 / Klk Linux v1.0</div><h3>Tu próximo sistema empieza aquí.</h3><p>Descarga la imagen publicada del proyecto. Klk Linux está en desarrollo: revisa la información disponible y asegúrate de que tu equipo cumple los requisitos antes de instalar.</p></div><div><a class="button primary" href="https://drive.google.com/file/d/18RZapJdeIa9FcyNpId9wheXN2sUceG6t/view?usp=drive_link" target="_blank" rel="noopener">Descargar ISO ↗</a><div class="microcopy">2.9 GB · GOOGLE DRIVE</div></div></div>
+<div class="status-panel"><div><div class="section-kicker">07 / RELEASE DISPONIBLE</div><h3>Klk Linux v1.0. Ya puedes empezar.</h3><p>Descarga la imagen publicada del proyecto. Klk Linux v1.0 está disponible para descargar. Revisa los requisitos y la información de la versión antes de instalar.</p></div><div><a class="button primary" href="https://drive.google.com/file/d/18RZapJdeIa9FcyNpId9wheXN2sUceG6t/view?usp=drive_link" target="_blank" rel="noopener">Descargar ISO ↗</a><div class="microcopy">2.9 GB · GOOGLE DRIVE</div></div></div>
 </section>
-<section id="legado">
+<section id="release-v2"><div class="section-head"><div class="section-kicker">08 / El camino continúa</div><h2 class="section-title">Una versión disponible.<br>La siguiente en marcha.</h2><p class="section-lead">Dos etapas distintas, con un estado claro para que sepas qué puedes instalar hoy y qué sigue evolucionando.</p></div><div class="release-grid"><article class="release-card available"><span class="release-tag"><i class="release-dot"></i> Disponible ahora</span><h3>Klk Linux v1.0</h3><p>La primera versión pública de Klk Linux está disponible. Puedes consultar sus requisitos, descargar la ISO y probarla en tu equipo.</p><div class="release-foot">RELEASE · DESCARGA DISPONIBLE</div></article><article class="release-card development"><span class="release-tag"><i class="release-dot"></i> En desarrollo</span><h3>Klk Linux v2.0</h3><p>La siguiente versión está en desarrollo. Esta página distinguirá claramente las novedades confirmadas cuando estén listas para anunciarse.</p><div class="release-foot">NEXT MAJOR VERSION · WORK IN PROGRESS</div></article></div></section>\n<section id="legado">
 <div class="section-head"><div class="section-kicker">08 / Historia del proyecto</div><h2 class="section-title">Cada versión deja<br>algo construido.</h2><p class="section-lead">Klk Linux continúa el camino del proyecto anterior.</p></div>
 <div class="status-panel"><div><h3>KlkOS — proyecto anterior</h3><p>KlkOS fue discontinuado y sustituido por Klk Linux. Ya no recibe actualizaciones ni soporte. Sus datos históricos no representan el rendimiento de Klk Linux.</p></div><span class="status-label">DISCONTINUADO</span></div>
 </section>
@@ -129,10 +197,11 @@ footer{border-top:1px solid var(--line);padding:38px 0 45px;background:#040813}.
 <details><summary>¿Se instalan los seis entornos?</summary><p>No. Durante la instalación se elige un entorno de escritorio.</p></details>
 <details><summary>¿Qué necesito para instalarlo?</summary><p>Un equipo compatible de 64 bits, espacio suficiente en disco y una memoria USB de al menos 4 GB.</p></details>
 <details><summary>¿KlkOS sigue recibiendo soporte?</summary><p>No. KlkOS fue discontinuado. El proyecto actual es Klk Linux.</p></details>
-<details><summary>¿La versión está terminada?</summary><p>Klk Linux es un proyecto en desarrollo. Consulta sus publicaciones y notas de versión para conocer su estado y posibles problemas.</p></details>
+<details><summary>¿La versión está terminada?</summary><p>Klk Linux v1.0 está disponible. Klk Linux v2.0 es la versión que se encuentra actualmente en desarrollo.</p></details>
 </div>
 </section>
 </div>
 </main>
 <footer><div class="shell"><div class="footer-inner"><a class="footer-brand" href="#inicio"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="38" cy="52" r="38" fill="#087cff"/><circle cx="162" cy="52" r="38" fill="#087cff"/><circle cx="38" cy="52" r="19" fill="#05080a"/><circle cx="162" cy="52" r="19" fill="#05080a"/><ellipse cx="100" cy="115" rx="72" ry="66" fill="#087cff"/><circle cx="72" cy="102" r="9" fill="#05080a"/><circle cx="128" cy="102" r="9" fill="#05080a"/><path d="M88 122Q100 116 112 122Q112 136 100 140Q88 136 88 122Z" fill="#05080a"/><path d="M70 152H130" stroke="#05080a" stroke-width="4" stroke-linecap="round"/></svg><span>Klk Linux<small>Ligero. Rápido. Tuyo.</small></span></a><div class="footer-links"><a href="#filosofia">Proyecto</a><a href="#entornos">Entornos</a><a href="#instalar">Instalación</a><a href="#descargar">Descargar</a></div></div><div class="copyright">INDEPENDENT LINUX PROJECT · BY NAIBEL · KLK LINUX v1.0</div></div></footer>
+<script>(()=>{const progress=document.getElementById('scroll-progress'),header=document.querySelector('header');const back=document.createElement('button');back.id='back-top';back.type='button';back.setAttribute('aria-label','Volver arriba');back.textContent='↑';document.body.appendChild(back);const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';header.classList.toggle('scrolled',scrollY>24);back.classList.toggle('show',scrollY>650)};addEventListener('scroll',update,{passive:true});update();back.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));const nodes=[...document.querySelectorAll('section,.metric,.feature,.env-card,.spec-card,.step,.status-panel,.terminal,.release-card')];nodes.forEach((el,i)=>{el.classList.add('reveal');if(i%4===1)el.classList.add('reveal-delay-1');if(i%4===2)el.classList.add('reveal-delay-2');if(i%4===3)el.classList.add('reveal-delay-3')});if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});nodes.forEach(el=>io.observe(el))}else nodes.forEach(el=>el.classList.add('visible'));document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const target=document.querySelector(a.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'',a.getAttribute('href'))}}));})();</script>
 </body></html>
